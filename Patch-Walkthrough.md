@@ -16,7 +16,7 @@ rm -fr /maria/backups/prePatch
 ulimit -n 8192
 
 # Run the backup
-mariabackup -umariabackup -p'Chr@M@riaB@ckUP1885' --backup --target-dir='/maria/backups/prePatch'
+mariabackup -umariabackup -p'YOURPASSHERE' --backup --target-dir='/maria/backups/prePatch'
 ```
 
 ---
